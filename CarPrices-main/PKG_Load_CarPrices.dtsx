@@ -1,0 +1,1745 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="5/5/2026 6:22:34 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LHB-LAT5530"
+  DTS:CreatorName="LHB-LAT5530\herub"
+  DTS:DTSID="{F8F8E244-F91C-4236-A493-6B9A2B120BD5}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="PKG_Load_CarPrices"
+  DTS:PackageType="5"
+  DTS:VersionBuild="78"
+  DTS:VersionGUID="{34C1A307-3F72-4F71-932C-413B671393EF}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CN_FF_CarPrices]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{4AADD517-207E-4267-A2F0-C88DBBC74881}"
+      DTS:ObjectName="CN_FF_CarPrices">
+      <DTS:PropertyExpression
+        DTS:Name="ConnectionString">@[User::FileToProcess]</DTS:PropertyExpression>
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="year"
+              DTS:DTSID="{301F4BBB-6BC9-41AC-9368-831BAD728671}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="make"
+              DTS:DTSID="{62C6A3B0-CF5A-45B8-A943-49C5D008F3EA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="model"
+              DTS:DTSID="{8CE9AD1B-9B8A-4B91-9CBD-A4CC063898CD}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="trim"
+              DTS:DTSID="{3302A8AA-A3B1-44B0-A191-3F00079632BB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="body"
+              DTS:DTSID="{39EB8DA4-4BAC-486C-BC38-C0EEEC022ADB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="transmission"
+              DTS:DTSID="{5F21AB03-64CE-4F58-8168-2DA6495F3904}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="vin"
+              DTS:DTSID="{1FB8CDB4-D060-4529-AAFB-EB964976A315}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="state"
+              DTS:DTSID="{E8E89C68-00FB-4D38-88DB-C41360BD95CF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="condition"
+              DTS:DTSID="{DBEEEBE3-AFDA-4788-90E5-76B94EA1B969}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="odometer"
+              DTS:DTSID="{1FD91041-35F8-487F-B0F2-C249C8855D77}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="color"
+              DTS:DTSID="{398410D6-6B1A-4921-B77D-DE930B1638FF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="interior"
+              DTS:DTSID="{E182D0E3-5A99-48DE-B19B-5DC8A0627CB4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="seller"
+              DTS:DTSID="{DA820B22-D5D8-4AC5-BA62-29B3304CC61C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="mmr"
+              DTS:DTSID="{2E7623A9-3AFF-457A-8C8B-75B6D0869FC6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="sellingprice"
+              DTS:DTSID="{F33C5C75-19B5-465E-9521-637542A22095}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="saledate"
+              DTS:DTSID="{841D7369-F9C2-4506-B035-9532CFEC9AE9}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{076050FA-7C24-4865-8711-A216CA546335}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="FileName">
+      <DTS:VariableValue
+        DTS:DataType="8"
+        xml:space="preserve"></DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{E751FBA9-3CDF-48C1-8984-84978739264F}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="FilesToProcess">
+      <DTS:VariableValue
+        DTS:DataSubType="ManagedSerializable"
+        DTS:DataType="13">
+        <SOAP-ENV:Envelope xmlns:clr="http://schemas.microsoft.com/soap/encoding/clr/1.0" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+          <SOAP-ENV:Body>
+            <xsd:anyType
+              id="ref-1"></xsd:anyType>
+          </SOAP-ENV:Body>
+        </SOAP-ENV:Envelope>
+      </DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{1B1C4559-EE69-47FF-B811-5E035A565E96}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="FileToProcess">
+      <DTS:VariableValue
+        DTS:DataType="8"
+        xml:space="preserve"></DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\FELC_GetFileList"
+      DTS:CreationName="STOCK:FOREACHLOOP"
+      DTS:DelayValidation="True"
+      DTS:Description="Foreach Loop Container"
+      DTS:DTSID="{189ED50E-0500-4D4C-AE09-F260DBB5E2A1}"
+      DTS:ExecutableType="STOCK:FOREACHLOOP"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="FELC_GetFileList">
+      <DTS:ForEachEnumerator
+        DTS:CreationName="Microsoft.ForEachFileEnumerator"
+        DTS:DTSID="{E5D8A2C2-6479-4300-B26B-5442598A49FD}"
+        DTS:ObjectName="{E5D8A2C2-6479-4300-B26B-5442598A49FD}">
+        <DTS:PropertyExpression
+          DTS:Name="Directory">@[$Project::InboundPath]</DTS:PropertyExpression>
+        <DTS:ObjectData>
+          <ForEachFileEnumeratorProperties>
+            <FEFEProperty
+              Folder="C:\Users\herub\source\repos\SQL\CarPrices\data\In" />
+            <FEFEProperty
+              FileSpec="Car*.csv" />
+            <FEFEProperty
+              FileNameRetrievalType="1" />
+            <FEFEProperty
+              Recurse="0" />
+          </ForEachFileEnumeratorProperties>
+        </DTS:ObjectData>
+      </DTS:ForEachEnumerator>
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\FELC_GetFileList\SQL_InsertFilesToProcess"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Execute SQL Task"
+          DTS:DTSID="{86B2F83A-8A83-4C39-AE12-AE76E1A88247}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="SQL_InsertFilesToProcess"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}"
+              SQLTask:SqlStatementSource="DECLARE @Filename VARCHAR(200)&#xA;DECLARE @FullPath VARCHAR(200)&#xA;DECLARE @FileExtension VARCHAR(20)&#xA;&#xA;SET @Filename = ?&#xA;SET @FullPath = ?&#xA;&#xA;&#xA;SET @FileExtension = UPPER(RIGHT(@Filename, CHARINDEX('.', REVERSE(@Filename)) - 1))&#xA;&#xA;IF (@FileExtension = 'CSV')&#xA;BEGIN&#xA;    INSERT INTO stg.FilesToProcess (FILENAME, FullPath)&#xA;    VALUES (@Filename, @FullPath);&#xA;END" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+              <SQLTask:ParameterBinding
+                SQLTask:ParameterName="0"
+                SQLTask:DtsVariableName="User::FileName"
+                SQLTask:ParameterDirection="Input"
+                SQLTask:DataType="129"
+                SQLTask:ParameterSize="-1" />
+              <SQLTask:ParameterBinding
+                SQLTask:ParameterName="1"
+                SQLTask:DtsVariableName="$Project::InboundPath"
+                SQLTask:ParameterDirection="Input"
+                SQLTask:DataType="129"
+                SQLTask:ParameterSize="-1" />
+            </SQLTask:SqlTaskData>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:ForEachVariableMappings>
+        <DTS:ForEachVariableMapping
+          DTS:CreationName=""
+          DTS:DTSID="{544A9CBA-F224-4F09-8DEF-DEA01E155425}"
+          DTS:ObjectName="{544A9CBA-F224-4F09-8DEF-DEA01E155425}"
+          DTS:ValueIndex="0"
+          DTS:VariableName="User::FileName" />
+      </DTS:ForEachVariableMappings>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\FELC_ReadCarPricesFiles"
+      DTS:CreationName="STOCK:FOREACHLOOP"
+      DTS:Description="Foreach Loop Container"
+      DTS:DTSID="{8A9CF97C-838F-4964-BE96-9EAAFBE39E3E}"
+      DTS:ExecutableType="STOCK:FOREACHLOOP"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="FELC_ReadCarPricesFiles">
+      <DTS:ForEachEnumerator
+        DTS:CreationName="Microsoft.ForEachADOEnumerator"
+        DTS:DTSID="{62CDF947-E7ED-4914-9BCE-A8FEF8577C25}"
+        DTS:ObjectName="{62CDF947-E7ED-4914-9BCE-A8FEF8577C25}">
+        <DTS:ObjectData>
+          <FEEADO
+            EnumType="EnumerateRowsInFirstTable"
+            VarName="User::FilesToProcess" />
+        </DTS:ObjectData>
+      </DTS:ForEachEnumerator>
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Data Flow Task"
+          DTS:DTSID="{983A18BF-0298-4728-B007-DC1990AACA96}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="DF_Load_CSV"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename"
+                  componentClassID="Microsoft.DerivedColumn"
+                  contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+                  description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+                  name="DER_Filename"
+                  usesDispositions="true">
+                  <inputs>
+                    <input
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Inputs[Derived Column Input]"
+                      description="Input to the Derived Column Transformation"
+                      name="Derived Column Input">
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Output]"
+                      description="Default Output of the Derived Column Transformation"
+                      exclusionGroup="1"
+                      name="Derived Column Output"
+                      synchronousInputId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Inputs[Derived Column Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Output].Columns[Filename]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Computation"
+                          errorRowDisposition="FailComponent"
+                          length="100"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Output].Columns[Filename]"
+                          name="Filename"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Derived Column Expression"
+                              name="Expression">(DT_WSTR,100)@[User::FileName]</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Derived Column Friendly Expression"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_WSTR,100)@[User::FileName]</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Error Output]"
+                      description="Error Output of the Derived Column Transformation"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Derived Column Error Output"
+                      synchronousInputId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Inputs[Derived Column Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices"
+                  componentClassID="Microsoft.FlatFileSource"
+                  contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+                  description="Flat File Source"
+                  localeId="1033"
+                  name="FF_SRC_CarPrices"
+                  usesDispositions="true"
+                  version="1">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      description="Specifies whether zero-length columns are treated as null."
+                      name="RetainNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                      name="FileNameColumnName"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Connections[FlatFileConnection]"
+                      connectionManagerID="Package.ConnectionManagers[CN_FF_CarPrices]"
+                      connectionManagerRefId="Package.ConnectionManagers[CN_FF_CarPrices]"
+                      name="FlatFileConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output]"
+                      name="Flat File Source Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[year]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[year]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[year]"
+                          name="year"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[make]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[make]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[make]"
+                          name="make"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[model]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[model]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[model]"
+                          name="model"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[trim]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[trim]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[trim]"
+                          name="trim"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[body]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[body]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[body]"
+                          name="body"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[transmission]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[transmission]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[transmission]"
+                          name="transmission"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[vin]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[vin]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[vin]"
+                          name="vin"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[state]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[state]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[state]"
+                          name="state"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[condition]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[condition]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[condition]"
+                          name="condition"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[odometer]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[odometer]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[odometer]"
+                          name="odometer"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[color]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[color]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[color]"
+                          name="color"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[interior]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[interior]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[interior]"
+                          name="interior"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[seller]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[seller]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[seller]"
+                          name="seller"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[mmr]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[mmr]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[mmr]"
+                          name="mmr"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[sellingprice]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[sellingprice]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[sellingprice]"
+                          name="sellingprice"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[saledate]"
+                          codePage="1252"
+                          dataType="str"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[saledate]"
+                          length="50"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[saledate]"
+                          name="saledate"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[year]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="year" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[make]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="make" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[model]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="model" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[trim]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="trim" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[body]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="body" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[transmission]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="transmission" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[vin]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="vin" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[state]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="state" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[condition]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="condition" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[odometer]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="odometer" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[color]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="color" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[interior]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="interior" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[seller]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="seller" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[mmr]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="mmr" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[sellingprice]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="sellingprice" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].ExternalColumns[saledate]"
+                          codePage="1252"
+                          dataType="str"
+                          length="50"
+                          name="saledate" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output]"
+                      isErrorOut="true"
+                      name="Flat File Source Error Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          codePage="1252"
+                          dataType="text"
+                          description="Flat File Source Error Output Column"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          name="Flat File Source Error Output Column" />
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+                  description="OLE DB Destination"
+                  name="OLE_DST_StageCarPrices"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset">[stg].[CarPrices]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Connections[OleDbConnection]"
+                      connectionManagerID="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[CN_SQL_CarDW]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input]"
+                      errorOrTruncationOperation="Insert"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="OLE DB Destination Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[year]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="year"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Year]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[year]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[make]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="make"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Make]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[make]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[model]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="model"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Model]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[model]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[trim]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="trim"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Trim]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[trim]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[body]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="body"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Body]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[body]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[transmission]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="transmission"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Transmission]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[transmission]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[vin]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="vin"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Vin]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[vin]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[state]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="state"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[State]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[state]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[condition]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="condition"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Condition]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[condition]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[odometer]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="odometer"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Odometer]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[odometer]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[color]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="color"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Color]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[color]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[interior]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="interior"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Interior]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[interior]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[seller]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="seller"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Seller]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[seller]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[sellingprice]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="sellingprice"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[SellingPrice]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[sellingprice]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[saledate]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="saledate"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[saledate]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[mmr]"
+                          cachedCodepage="1252"
+                          cachedDataType="str"
+                          cachedLength="50"
+                          cachedName="mmr"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[MarketValue]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output].Columns[mmr]" />
+                        <inputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].Columns[Filename]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="Filename"
+                          externalMetadataColumnId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[FileName]"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Output].Columns[Filename]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Year]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Year" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Make]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Make" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Model]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Model" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Trim]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Trim" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Body]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Body" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Transmission]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Transmission" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Vin]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Vin" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[State]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="State" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Condition]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Condition" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Odometer]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Odometer" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Color]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Color" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Interior]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Interior" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Seller]"
+                          codePage="1252"
+                          dataType="str"
+                          length="150"
+                          name="Seller" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[MarketValue]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="MarketValue" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[SellingPrice]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="SellingPrice" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="SaleDate" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate2]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="SaleDate2" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Offset]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Offset" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[TimeZone]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="TimeZone" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[FileName]"
+                          dataType="wstr"
+                          length="100"
+                          name="FileName" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Status]"
+                          codePage="1252"
+                          dataType="str"
+                          length="100"
+                          name="Status" />
+                        <externalMetadataColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input].ExternalColumns[Comments]"
+                          codePage="1252"
+                          dataType="str"
+                          length="500"
+                          name="Comments" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Outputs[OLE DB Destination Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="OLE DB Destination Error Output"
+                      synchronousInputId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV.Paths[Derived Column Output]"
+                  endId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices.Inputs[OLE DB Destination Input]"
+                  name="Derived Column Output"
+                  startId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Outputs[Derived Column Output]" />
+                <path
+                  refId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV.Paths[Flat File Source Output]"
+                  endId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename.Inputs[Derived Column Input]"
+                  name="Flat File Source Output"
+                  startId="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices.Outputs[Flat File Source Output]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:ForEachVariableMappings>
+        <DTS:ForEachVariableMapping
+          DTS:CreationName=""
+          DTS:DTSID="{0585AB41-4E10-4121-BF4D-3DAD9D9C634C}"
+          DTS:ObjectName="{0585AB41-4E10-4121-BF4D-3DAD9D9C634C}"
+          DTS:ValueIndex="0"
+          DTS:VariableName="User::FileToProcess" />
+        <DTS:ForEachVariableMapping
+          DTS:CreationName=""
+          DTS:DTSID="{20F0CC61-F5EC-4E02-A3D4-4F9F73ED2D00}"
+          DTS:ObjectName="{20F0CC61-F5EC-4E02-A3D4-4F9F73ED2D00}"
+          DTS:ValueIndex="1"
+          DTS:VariableName="User::FileName" />
+      </DTS:ForEachVariableMappings>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_CleanStageTable"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{1FB1B2AC-F4DB-40ED-A2F9-5BFEBEE95597}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_CleanStageTable"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}"
+          SQLTask:BypassPrepare="False"
+          SQLTask:SqlStatementSource="EXEC stg.proc_CleanStageTable" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_DataCleaning"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{9e422415-43e3-4d50-a760-695acfa8a233}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_DataCleaning"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}"
+          SQLTask:BypassPrepare="False"
+          SQLTask:SqlStatementSource="EXEC stg.proc_DataCleaning" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_GetFileListToProcess"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{DB327E40-7C99-45E6-917B-3733BF3E7E70}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_GetFileListToProcess"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}"
+          SQLTask:SqlStatementSource="SELECT FullPath, Filename&#xA;FROM stg.FilesToProcess"
+          SQLTask:ResultType="ResultSetType_Rowset" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ResultBinding
+            SQLTask:ResultName="0"
+            SQLTask:DtsVariableName="User::FilesToProcess" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_Log_Insert"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{223B8380-2F31-4735-8B0C-4772ECA2C2D8}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_Log_Insert"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}"
+          SQLTask:SqlStatementSource="INSERT INTO Logs.ETLLog (EventType, ProjectName, ProcessName, TaskName, MESSAGE, AdditionalInfo)&#xA;VALUES ('INFO', ?, ?, '', 'Start data loading process', '');" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="0"
+            SQLTask:DtsVariableName="$Project::ProjectName"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="129"
+            SQLTask:ParameterSize="-1" />
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="1"
+            SQLTask:DtsVariableName="System::PackageName"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="129"
+            SQLTask:ParameterSize="-1" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_UpdateFullPath"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{EAE0B277-402A-4857-8366-A4E827EEEC48}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_UpdateFullPath"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D2E510F6-8F4A-4798-A0A8-C7ABDEFB2AB2}"
+          SQLTask:SqlStatementSource="UPDATE stg.FilesToProcess&#xA;SET FileType = 'CSV'&#xA;   ,FullPath =&#xA;        CASE&#xA;            WHEN RIGHT(FullPath, 1) = '\'&#xA;                THEN FullPath + FileName&#xA;            ELSE FullPath + '\' + FileName&#xA;        END;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{2E522A06-CA6A-48CB-B5CA-CDA6700FAE6D}"
+      DTS:From="Package\SQL_Log_Insert"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\SQL_CleanStageTable" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{22A39EAB-A3E1-404D-A1AA-48720F71FB3C}"
+      DTS:From="Package\SQL_CleanStageTable"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\FELC_GetFileList" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{F0D373F1-5F25-4E1D-948C-8E032E98843F}"
+      DTS:From="Package\FELC_ReadCarPricesFiles"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 2"
+      DTS:To="Package\SQL_DataCleaning" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{CC0579BB-F218-4E94-BF70-01C652345887}"
+      DTS:From="Package\FELC_GetFileList"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 3"
+      DTS:To="Package\SQL_UpdateFullPath" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{6AC8F845-502D-4D46-BD98-6AA55EC3E12F}"
+      DTS:From="Package\SQL_UpdateFullPath"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 4"
+      DTS:To="Package\SQL_GetFileListToProcess" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 5]"
+      DTS:CreationName=""
+      DTS:DTSID="{263747A4-4588-4405-A84D-D2CCE23F4DCE}"
+      DTS:From="Package\SQL_GetFileListToProcess"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 5"
+      DTS:To="Package\FELC_ReadCarPricesFiles" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="170,42"
+          Id="Package\FELC_GetFileList\SQL_InsertFilesToProcess"
+          TopLeft="37,18" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="233,103"
+          Size="233,146"
+          Id="Package\FELC_GetFileList"
+          TopLeft="101.161224489796,176.761904761905" />
+        <NodeLayout
+          Size="155,42"
+          Id="Package\FELC_ReadCarPricesFiles\DF_Load_CSV"
+          TopLeft="43.3,27" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="249,124"
+          Size="249,167"
+          Id="Package\FELC_ReadCarPricesFiles"
+          TopLeft="93.1612244897958,488.904761904762" />
+        <NodeLayout
+          Size="199,42"
+          Id="Package\SQL_CleanStageTable"
+          TopLeft="118.161224489796,107.380952380952" />
+        <NodeLayout
+          Size="218,42"
+          Id="Package\SQL_DataCleaning"
+          TopLeft="108.661224489796,683.285714285714" />
+        <NodeLayout
+          Size="212,42"
+          Id="Package\SQL_GetFileListToProcess"
+          TopLeft="111.661224489796,419.523809523809" />
+        <NodeLayout
+          Size="159,42"
+          Id="Package\SQL_Log_Insert"
+          TopLeft="138.161224489796,38" />
+        <NodeLayout
+          Size="183,42"
+          Id="Package\SQL_UpdateFullPath"
+          TopLeft="126.161224489796,350.142857142857" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="217.661224489796,80">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.3809523809524"
+              Start="0,0"
+              End="0,19.8809523809524">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.8809523809524" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="217.661224489796,149.380952380952">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.3809523809524"
+              Start="0,0"
+              End="0,19.8809523809524">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.8809523809524" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 2]"
+          TopLeft="217.661224489796,655.904761904762">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.3809523809524"
+              Start="0,0"
+              End="0,19.8809523809524">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.8809523809524" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="217.661224489796,322.761904761905">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.3809523809524"
+              Start="0,0"
+              End="0,19.8809523809524">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.8809523809524" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 4]"
+          TopLeft="217.661224489796,392.142857142857">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.3809523809524"
+              Start="0,0"
+              End="0,19.8809523809524">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.8809523809524" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 5]"
+          TopLeft="217.661224489796,461.523809523809">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.3809523809523"
+              Start="0,0"
+              End="0,19.8809523809523">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.8809523809523" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\FELC_ReadCarPricesFiles\DF_Load_CSV">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="176,42"
+          Id="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\FF_SRC_CarPrices"
+          TopLeft="127.333333333333,54" />
+        <NodeLayout
+          Size="158,42"
+          Id="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\DER_Filename"
+          TopLeft="136.333333333333,145" />
+        <NodeLayout
+          Size="212,42"
+          Id="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices"
+          TopLeft="109.333333333333,242" />
+        <EdgeLayout
+          Id="Package\FELC_ReadCarPricesFiles\DF_Load_CSV.Paths[Flat File Source Output]"
+          TopLeft="215.333333333333,96">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,49"
+              Start="0,0"
+              End="0,41.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,41.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\FELC_ReadCarPricesFiles\DF_Load_CSV.Paths[Derived Column Output]"
+          TopLeft="215.333333333333,187">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,55"
+              Start="0,0"
+              End="0,47.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,47.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\FELC_ReadCarPricesFiles\DF_Load_CSV\OLE_DST_StageCarPrices">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
